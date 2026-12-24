@@ -9,7 +9,7 @@ load_dotenv()
 # DATABASE_URI = os.getenv("DATABASE_URI")
 
 
-engine = create_engine('postgresql+psycopg2://postgres:waris4200@localhost:5432/python_etl')
+engine = create_engine('postgresql+psycopg2://keey you own name password@localhost:5432/python_etl')
 
 def test_connection():
     try:
